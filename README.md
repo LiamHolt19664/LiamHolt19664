@@ -1,16 +1,15 @@
-## Hi there 👋
+# Greetings, I'm LiamHolt19664 🎸
 
-<!--
-**LiamHolt19664/LiamHolt19664** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thinking in code. Hobbyist developer.
 
-Here are some ideas to get you started:
+**These days:** Learning Perl and Haskell; Exploring clean code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Swift & iOS` · `Python & SQL` · `Lua` · `TypeScript & Next.js` · `Ruby`
+
+**Away from the keyboard:** Loves bug bounties and sci-fi movies. Weekends are for side projects and long walks.
+
+Thanks for stopping by!
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
